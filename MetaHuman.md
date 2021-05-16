@@ -16,7 +16,7 @@
 
 ![005](https://user-images.githubusercontent.com/33665775/118388558-3e1aee00-b660-11eb-8a92-08a5acee2734.jpg)
 
-### 5. Content の MetaHuman > Taro にある BP_Taro を開き、親クラスを MP_MopPawn に変更します。
+### 5. Content の MetaHuman フォルダーにあるインポートした MetaHuman の Blueprint を開き、親クラスを MP_MopPawn に変更します。
 
 ![020](https://user-images.githubusercontent.com/33665775/118388574-43783880-b660-11eb-9dee-7314fa1a0f33.jpg)
 ![021](https://user-images.githubusercontent.com/33665775/118388575-4410cf00-b660-11eb-8379-5a374f1711f3.jpg)
